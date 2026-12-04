@@ -1,0 +1,32 @@
+[v3] device=cuda Tesla T4
+[v3 data] train=46 val=8 (['IDRiD_04', 'IDRiD_11', 'IDRiD_18', 'IDRiD_25', 'IDRiD_32', 'IDRiD_39', 'IDRiD_46', 'IDRiD_53']) test=27 | val images with SE: 6
+Downloading: "https://download.pytorch.org/models/efficientnet_b1_rwightman-bac287d4.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b1_rwightman-bac287d4.pth
+  0%|          | 0.00/30.1M [00:00<?, ?B/s] 30%|███       | 9.12M/30.1M [00:00<00:00, 95.4MB/s]100%|██████████| 30.1M/30.1M [00:00<00:00, 159MB/s] 
+[wfdenet_plus_v3] ep 010 loss=1.5103 VAL mDice=31.11 mAUPR=50.22 (5.1 min)
+[wfdenet_plus_v3] ep 020 loss=1.0805 VAL mDice=62.90 mAUPR=66.85 (9.8 min)
+[wfdenet_plus_v3] ep 030 loss=0.9676 VAL mDice=63.84 mAUPR=67.88 (14.6 min)
+[wfdenet_plus_v3] ep 040 loss=0.9142 VAL mDice=65.27 mAUPR=68.87 (19.4 min)
+[wfdenet_plus_v3] ep 050 loss=0.8541 VAL mDice=65.35 mAUPR=68.86 (24.2 min)
+[wfdenet_plus_v3] ep 060 loss=0.8462 VAL mDice=65.93 mAUPR=69.28 (29.0 min)
+[wfdenet_plus_v3] ep 070 loss=0.8153 VAL mDice=65.78 mAUPR=69.20 (33.8 min)
+[wfdenet_plus_v3] ep 080 loss=0.7916 VAL mDice=65.57 mAUPR=68.95 (38.6 min)
+[wfdenet_plus_v3] ep 090 loss=0.7696 VAL mDice=65.18 mAUPR=68.53 (43.4 min)
+[wfdenet_plus_v3] ep 100 loss=0.7687 VAL mDice=64.41 mAUPR=67.82 (48.2 min)
+[wfdenet_plus_v3] ep 110 loss=0.7504 VAL mDice=64.81 mAUPR=68.14 (52.9 min)
+[wfdenet_plus_v3] ep 120 loss=0.7076 VAL mDice=65.02 mAUPR=68.37 (57.7 min)
+[wfdenet_plus_v3] ep 130 loss=0.7202 VAL mDice=64.43 mAUPR=67.83 (62.5 min)
+[wfdenet_plus_v3] ep 140 loss=0.7291 VAL mDice=64.67 mAUPR=68.02 (67.3 min)
+[wfdenet_plus_v3] ep 150 loss=0.7180 VAL mDice=64.60 mAUPR=67.99 (72.1 min)
+        Variant      Selection  Epoch         Scenario  mDice  mIoU  mAUPR  Dice_MA
+wfdenet_plus_v3 best_val_model     60            clean  65.18 49.36  68.46    46.85
+wfdenet_plus_v3 best_val_model     60 low_illumination  62.87 47.10  65.07    43.82
+wfdenet_plus_v3 best_val_model     60   gaussian_noise  49.11 35.03  51.73    11.89
+wfdenet_plus_v3 best_val_model     60     defocus_blur  61.77 45.87  64.93    39.83
+wfdenet_plus_v3 best_val_model     60   low_resolution  63.12 47.29  66.11    41.82
+wfdenet_plus_v3 best_val_model     60    combined_hard  47.98 34.05  49.30    12.67
+wfdenet_plus_v3     last_model    150            clean  63.89 48.02  66.77    44.39
+wfdenet_plus_v3     last_model    150 low_illumination  61.59 45.92  63.75    42.42
+wfdenet_plus_v3     last_model    150   gaussian_noise  50.14 36.09  51.68    12.33
+wfdenet_plus_v3     last_model    150     defocus_blur  59.45 43.36  61.97    38.56
+wfdenet_plus_v3     last_model    150   low_resolution  61.09 45.08  63.82    40.33
+wfdenet_plus_v3     last_model    150    combined_hard  48.54 34.70  49.22    11.58

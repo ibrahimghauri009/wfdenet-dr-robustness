@@ -1,0 +1,28 @@
+[ddr] train: 383 images, with lesions: {'EX': 245, 'HE': 294, 'SE': 111, 'MA': 314}
+Corrupt JPEG data: 36 extraneous bytes before marker 0xd9
+[ddr] valid: 149 images, with lesions: {'EX': 70, 'HE': 113, 'SE': 86, 'MA': 132}
+Downloading: "https://download.pytorch.org/models/efficientnet_b1_rwightman-bac287d4.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b1_rwightman-bac287d4.pth
+  0%|          | 0.00/30.1M [00:00<?, ?B/s] 30%|███       | 9.12M/30.1M [00:00<00:00, 95.3MB/s] 92%|█████████▏| 27.6M/30.1M [00:00<00:00, 153MB/s] 100%|██████████| 30.1M/30.1M [00:00<00:00, 149MB/s]
+[wfdenet_plus_ddr] 42 epochs x 287 steps = 12054 steps on cuda
+[wfdenet_plus_ddr] ep 04/42 loss=1.3891 VAL mDice=52.01 mAUPR=52.91 (15.8 min)
+[wfdenet_plus_ddr] ep 08/42 loss=1.2592 VAL mDice=55.28 mAUPR=56.78 (31.3 min)
+[wfdenet_plus_ddr] ep 12/42 loss=1.2013 VAL mDice=56.34 mAUPR=57.71 (46.9 min)
+[wfdenet_plus_ddr] ep 16/42 loss=1.0354 VAL mDice=53.32 mAUPR=55.37 (62.4 min)
+[wfdenet_plus_ddr] ep 20/42 loss=0.9512 VAL mDice=55.56 mAUPR=57.19 (78.0 min)
+[wfdenet_plus_ddr] ep 24/42 loss=0.7972 VAL mDice=55.71 mAUPR=57.42 (93.5 min)
+[wfdenet_plus_ddr] ep 28/42 loss=0.7425 VAL mDice=56.33 mAUPR=57.57 (109.0 min)
+[wfdenet_plus_ddr] ep 32/42 loss=0.7185 VAL mDice=56.80 mAUPR=58.14 (124.6 min)
+[wfdenet_plus_ddr] ep 36/42 loss=0.6941 VAL mDice=56.95 mAUPR=58.11 (140.1 min)
+[wfdenet_plus_ddr] ep 40/42 loss=0.6806 VAL mDice=57.11 mAUPR=58.32 (155.6 min)
+[wfdenet_plus_ddr] ep 42/42 loss=0.6786 VAL mDice=57.07 mAUPR=58.29 (163.4 min)
+Corrupt JPEG data: 40 extraneous bytes before marker 0xd9
+[ddr] test: 225 images, with lesions: {'EX': 171, 'HE': 194, 'SE': 42, 'MA': 124}
+[idrid] 27 images, original_idrid_960x1440
+-- wfdenet_plus_ddr best_val_model (epoch 40)
+wfdenet_plus_ddr__ddr2ddr__best_val_model                  mDice=41.71 mIoU=27.12 mAUPR=41.63 | Dice EX=56.7 HE=40.8 SE=47.1 MA=22.3
+wfdenet_plus_ddr__ddr2idrid__source__best_val_model        mDice=56.57 mIoU=40.63 mAUPR=61.40 | Dice EX=70.9 HE=61.8 SE=59.6 MA=34.0
+wfdenet_plus_ddr__ddr2idrid__target__best_val_model        mDice=56.18 mIoU=40.30 mAUPR=59.86 | Dice EX=69.7 HE=63.8 SE=58.3 MA=32.9
+-- wfdenet_plus_ddr last_model (epoch 42)
+wfdenet_plus_ddr__ddr2ddr__last_model                      mDice=41.70 mIoU=27.12 mAUPR=41.74 | Dice EX=56.6 HE=41.0 SE=47.1 MA=22.1
+wfdenet_plus_ddr__ddr2idrid__source__last_model            mDice=56.59 mIoU=40.61 mAUPR=61.13 | Dice EX=70.8 HE=62.0 SE=59.0 MA=34.6
+wfdenet_plus_ddr__ddr2idrid__target__last_model            mDice=56.33 mIoU=40.40 mAUPR=59.93 | Dice EX=69.5 HE=64.1 SE=58.3 MA=33.4

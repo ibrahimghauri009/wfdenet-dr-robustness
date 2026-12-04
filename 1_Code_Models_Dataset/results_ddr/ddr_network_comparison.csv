@@ -1,0 +1,3 @@
+Test,n,dDice,lo,hi,significant_95
+ddr2ddr,225,-3.14,-5.52,-1.05,True
+ddr2idrid__source,27,1.0,-0.63,3.12,False

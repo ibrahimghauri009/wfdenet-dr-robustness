@@ -1,0 +1,9 @@
+Variant,seen_mean_mDice,unseen_mean_mDice,extrap_mean_mDice,clean_mDice
+baseline,35.71,46.09,26.59,64.42
+baseline_robaug,55.12,44.57,37.85,64.22
+improved_full,53.67,49.54,40.9,64.04
+baseline_v2,40.14,42.3,22.88,65.25
+wfdenet_plus_v2,57.62,45.6,47.79,66.35
+ablation_clahe,54.15,51.5,39.59,64.19
+baseline_matched_v3,55.8,45.4,47.48,65.06
+wfdenet_plus_v3,56.98,45.69,46.46,65.18

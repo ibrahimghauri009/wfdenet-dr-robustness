@@ -1,0 +1,13 @@
+Variant,Selection,Epoch,Seed,Scenario,Dice_EX,Dice_HE,Dice_SE,Dice_MA,AUPR_EX,AUPR_HE,AUPR_SE,AUPR_MA,mDice,mIoU,mAUPR
+baseline_matched_v3,best_val_model,110,42,clean,77.8,65.49,70.91,46.09,82.93,69.75,75.13,45.18,65.07,49.31,68.25
+baseline_matched_v3,best_val_model,110,42,low_illumination,79.32,56.22,68.66,44.1,84.86,58.13,71.28,42.45,62.08,46.35,64.18
+baseline_matched_v3,best_val_model,110,42,gaussian_noise,66.73,55.71,55.21,13.17,70.94,57.2,62.96,10.01,47.7,33.47,50.28
+baseline_matched_v3,best_val_model,110,42,defocus_blur,72.3,64.87,68.29,37.85,76.86,68.94,71.39,36.07,60.83,44.95,63.31
+baseline_matched_v3,best_val_model,110,42,low_resolution,74.82,66.76,69.66,40.83,79.35,70.55,73.33,39.11,63.02,47.24,65.58
+baseline_matched_v3,best_val_model,110,42,combined_hard,70.42,38.83,59.27,13.02,74.38,45.36,62.39,9.73,45.38,31.88,47.97
+baseline_matched_v3,last_model,150,42,clean,77.28,64.69,72.25,45.43,82.31,69.12,75.3,44.33,64.91,49.18,67.76
+baseline_matched_v3,last_model,150,42,low_illumination,79.4,58.12,67.82,43.17,85.0,59.29,70.33,41.46,62.13,46.41,64.02
+baseline_matched_v3,last_model,150,42,gaussian_noise,67.22,56.79,64.8,13.5,71.3,58.3,67.89,10.64,50.58,36.36,52.03
+baseline_matched_v3,last_model,150,42,defocus_blur,72.1,64.31,66.93,37.32,76.64,68.44,68.93,35.57,60.17,44.25,62.4
+baseline_matched_v3,last_model,150,42,low_resolution,74.47,66.05,69.33,40.2,78.92,70.17,71.76,38.51,62.51,46.71,64.84
+baseline_matched_v3,last_model,150,42,combined_hard,70.17,43.46,64.21,13.73,74.18,44.6,65.77,10.73,47.89,34.12,48.82

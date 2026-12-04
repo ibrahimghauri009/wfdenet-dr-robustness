@@ -1,0 +1,8 @@
+Corrupt JPEG data: 40 extraneous bytes before marker 0xd9
+[ddr] test: 225 images, with lesions: {'EX': 171, 'HE': 194, 'SE': 42, 'MA': 124}
+baseline__idrid2ddr__target                                mDice=29.77 mIoU=18.31 mAUPR=30.90 | Dice EX=49.0 HE=37.4 SE=14.4 MA=18.3
+baseline_matched_v3__idrid2ddr__target                     mDice=31.06 mIoU=19.36 mAUPR=35.62 | Dice EX=51.5 HE=39.4 SE=14.9 MA=18.4
+wfdenet_plus_v3__idrid2ddr__target                         mDice=32.78 mIoU=20.69 mAUPR=36.46 | Dice EX=52.8 HE=43.6 SE=15.9 MA=18.8
+baseline_robaug__idrid2ddr__target                         mDice=30.50 mIoU=18.94 mAUPR=33.81 | Dice EX=49.4 HE=40.6 SE=12.3 MA=19.7
+improved_full__idrid2ddr__target                           mDice=31.30 mIoU=19.37 mAUPR=33.13 | Dice EX=47.8 HE=42.4 SE=17.7 MA=17.4
+ablation_clahe__idrid2ddr__target                          mDice=31.83 mIoU=20.06 mAUPR=32.73 | Dice EX=48.1 HE=48.1 SE=12.6 MA=18.6

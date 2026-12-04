@@ -1,0 +1,32 @@
+[v3] device=cuda Tesla T4
+[v3 data] train=46 val=8 (['IDRiD_04', 'IDRiD_11', 'IDRiD_18', 'IDRiD_25', 'IDRiD_32', 'IDRiD_39', 'IDRiD_46', 'IDRiD_53']) test=27 | val images with SE: 6
+Downloading: "https://download.pytorch.org/models/efficientnet_b1_rwightman-bac287d4.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b1_rwightman-bac287d4.pth
+  0%|          | 0.00/30.1M [00:00<?, ?B/s] 21%|██        | 6.38M/30.1M [00:00<00:00, 66.5MB/s] 71%|███████▏  | 21.5M/30.1M [00:00<00:00, 120MB/s] 100%|██████████| 30.1M/30.1M [00:00<00:00, 130MB/s]
+[baseline_matched_v3] ep 010 loss=1.5433 VAL mDice=42.92 mAUPR=50.67 (4.8 min)
+[baseline_matched_v3] ep 020 loss=1.0437 VAL mDice=59.58 mAUPR=65.37 (9.3 min)
+[baseline_matched_v3] ep 030 loss=0.9357 VAL mDice=63.50 mAUPR=67.17 (13.8 min)
+[baseline_matched_v3] ep 040 loss=0.8907 VAL mDice=64.40 mAUPR=68.04 (18.3 min)
+[baseline_matched_v3] ep 050 loss=0.8402 VAL mDice=64.49 mAUPR=67.97 (22.8 min)
+[baseline_matched_v3] ep 060 loss=0.8346 VAL mDice=64.58 mAUPR=67.95 (27.4 min)
+[baseline_matched_v3] ep 070 loss=0.8141 VAL mDice=65.31 mAUPR=68.61 (31.9 min)
+[baseline_matched_v3] ep 080 loss=0.7985 VAL mDice=65.20 mAUPR=68.53 (36.4 min)
+[baseline_matched_v3] ep 090 loss=0.7784 VAL mDice=65.06 mAUPR=68.59 (40.9 min)
+[baseline_matched_v3] ep 100 loss=0.7713 VAL mDice=65.23 mAUPR=68.40 (45.4 min)
+[baseline_matched_v3] ep 110 loss=0.7326 VAL mDice=65.42 mAUPR=68.63 (49.9 min)
+[baseline_matched_v3] ep 120 loss=0.7082 VAL mDice=65.10 mAUPR=68.47 (54.4 min)
+[baseline_matched_v3] ep 130 loss=0.6958 VAL mDice=64.74 mAUPR=67.91 (59.0 min)
+[baseline_matched_v3] ep 140 loss=0.6964 VAL mDice=64.46 mAUPR=67.69 (63.5 min)
+[baseline_matched_v3] ep 150 loss=0.7257 VAL mDice=64.19 mAUPR=67.37 (67.9 min)
+            Variant      Selection  Epoch         Scenario  mDice  mIoU  mAUPR  Dice_MA
+baseline_matched_v3 best_val_model    110            clean  65.07 49.31  68.25    46.09
+baseline_matched_v3 best_val_model    110 low_illumination  62.08 46.35  64.18    44.10
+baseline_matched_v3 best_val_model    110   gaussian_noise  47.70 33.47  50.28    13.17
+baseline_matched_v3 best_val_model    110     defocus_blur  60.83 44.95  63.31    37.85
+baseline_matched_v3 best_val_model    110   low_resolution  63.02 47.24  65.58    40.83
+baseline_matched_v3 best_val_model    110    combined_hard  45.38 31.88  47.97    13.02
+baseline_matched_v3     last_model    150            clean  64.91 49.18  67.76    45.43
+baseline_matched_v3     last_model    150 low_illumination  62.13 46.41  64.02    43.17
+baseline_matched_v3     last_model    150   gaussian_noise  50.58 36.36  52.03    13.50
+baseline_matched_v3     last_model    150     defocus_blur  60.17 44.25  62.40    37.32
+baseline_matched_v3     last_model    150   low_resolution  62.51 46.71  64.84    40.20
+baseline_matched_v3     last_model    150    combined_hard  47.89 34.12  48.82    13.73
