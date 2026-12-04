@@ -1,0 +1,28 @@
+[ddr] train: 383 images, with lesions: {'EX': 245, 'HE': 294, 'SE': 111, 'MA': 314}
+Corrupt JPEG data: 36 extraneous bytes before marker 0xd9
+[ddr] valid: 149 images, with lesions: {'EX': 70, 'HE': 113, 'SE': 86, 'MA': 132}
+Downloading: "https://download.pytorch.org/models/efficientnet_b1_rwightman-bac287d4.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b1_rwightman-bac287d4.pth
+  0%|          | 0.00/30.1M [00:00<?, ?B/s] 30%|███       | 9.12M/30.1M [00:00<00:00, 95.1MB/s]100%|██████████| 30.1M/30.1M [00:00<00:00, 161MB/s] 
+[baseline_ddr] 42 epochs x 287 steps = 12054 steps on cuda
+[baseline_ddr] ep 04/42 loss=1.3807 VAL mDice=51.24 mAUPR=51.93 (14.7 min)
+[baseline_ddr] ep 08/42 loss=1.2493 VAL mDice=54.71 mAUPR=56.36 (29.1 min)
+[baseline_ddr] ep 12/42 loss=1.2027 VAL mDice=55.69 mAUPR=57.26 (43.5 min)
+[baseline_ddr] ep 16/42 loss=1.0229 VAL mDice=55.17 mAUPR=56.65 (57.9 min)
+[baseline_ddr] ep 20/42 loss=0.9482 VAL mDice=54.99 mAUPR=56.49 (72.3 min)
+[baseline_ddr] ep 24/42 loss=0.8437 VAL mDice=55.63 mAUPR=56.85 (86.6 min)
+[baseline_ddr] ep 28/42 loss=0.7555 VAL mDice=56.89 mAUPR=58.34 (100.9 min)
+[baseline_ddr] ep 32/42 loss=0.7120 VAL mDice=56.50 mAUPR=57.93 (115.3 min)
+[baseline_ddr] ep 36/42 loss=0.6972 VAL mDice=56.66 mAUPR=57.91 (129.7 min)
+[baseline_ddr] ep 40/42 loss=0.6887 VAL mDice=57.08 mAUPR=58.32 (144.1 min)
+[baseline_ddr] ep 42/42 loss=0.6867 VAL mDice=57.04 mAUPR=58.26 (151.4 min)
+Corrupt JPEG data: 40 extraneous bytes before marker 0xd9
+[ddr] test: 225 images, with lesions: {'EX': 171, 'HE': 194, 'SE': 42, 'MA': 124}
+[idrid] 27 images, original_idrid_960x1440
+-- baseline_ddr best_val_model (epoch 40)
+baseline_ddr__ddr2ddr__best_val_model                      mDice=44.85 mIoU=29.79 mAUPR=45.64 | Dice EX=57.3 HE=49.6 SE=50.1 MA=22.4
+baseline_ddr__ddr2idrid__source__best_val_model            mDice=55.57 mIoU=39.74 mAUPR=59.32 | Dice EX=71.3 HE=62.3 SE=55.6 MA=33.1
+baseline_ddr__ddr2idrid__target__best_val_model            mDice=56.52 mIoU=40.70 mAUPR=59.41 | Dice EX=71.7 HE=63.9 SE=57.1 MA=33.4
+-- baseline_ddr last_model (epoch 42)
+baseline_ddr__ddr2ddr__last_model                          mDice=44.76 mIoU=29.73 mAUPR=45.45 | Dice EX=57.4 HE=49.5 SE=49.9 MA=22.2
+baseline_ddr__ddr2idrid__source__last_model                mDice=55.59 mIoU=39.80 mAUPR=59.22 | Dice EX=71.4 HE=62.5 SE=55.8 MA=32.6
+baseline_ddr__ddr2idrid__target__last_model                mDice=56.45 mIoU=40.69 mAUPR=59.36 | Dice EX=71.9 HE=63.8 SE=57.4 MA=32.8
